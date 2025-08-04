@@ -1,0 +1,80 @@
+body {
+  background: #1b1c26;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  letter-spacing: 2px;
+  margin-top: 32px;
+}
+
+.container {
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 24px 28px;
+  border-radius: 18px;
+  background: #232946;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.21);
+}
+
+#status {
+  margin-bottom: 20px;
+  font-size: 1.17em;
+  min-height: 30px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 70px);
+  grid-template-rows: repeat(3, 70px);
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.cell {
+  background: #393e6e;
+  color: #ffd93d;
+  font-size: 2.6em;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s;
+  font-weight: bold;
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cell:disabled {
+  color: #bcbcbc;
+  background: #444869;
+  cursor: not-allowed;
+}
+
+.cell.winner {
+  /* winning highlight will be handled inline in JS, but you can add extra style here */
+  font-size: 2.8em;
+  font-weight: 900;
+}
+
+#resetBtn {
+  margin-top: 6px;
+  background-color: #7289da;
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 7px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.23s;
+}
+#resetBtn:hover {
+  background: #5767a2;
+}
